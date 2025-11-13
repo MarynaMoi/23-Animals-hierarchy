@@ -33,15 +33,14 @@ class Birds extends Animals {
   static maxAge = 100;
   static maxWeight = 150;
 
-  // s= age; //чому так не можна
-  // console.log(s);
+
 
   move() {
     console.log(`${this.nameAnimal} літає в небі або ходить по землі`);
   }
 
   say(sound = "Чірік") {
-    //чому тут не потрібно об'являти змінну
+ 
     console.log(
       `Спосіб спілкування птахів — це звуки: спів, щебетання, 
       крики, свист, курлитання, ухання та кукурікання. 
